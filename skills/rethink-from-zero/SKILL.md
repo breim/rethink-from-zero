@@ -28,7 +28,20 @@ Follow these rules in all phases:
 - Keep each artifact to one page. A long artifact hides a weak decision.
 - If you cannot ask the user, write your assumption in the artifact and continue.
 
-Match the effort to the decision. For a small decision, use one moment, one barrier, and two short designs. Keep the isolation in Phase 5 for all sizes, because the comparison has no value without it.
+## Select the size
+
+If the user asks for a light process, or if the team can change the decision in a few days, use the small size.
+
+| Part | Small size | Large size |
+|------|------------|------------|
+| Assumptions | Five | Eight or more |
+| Moments | One, and one of failure | Up to three, and one of failure |
+| Barriers | The largest one | All |
+| Each design | 200 words | One page |
+| Each demo | One static page, or a script of the moment | A demo that a person can operate |
+| Judge | You | A new subagent |
+
+Use two isolated designers for the two sizes. The comparison has no value without the isolation.
 
 ## Start at a later phase
 
@@ -61,7 +74,8 @@ A hard constraint is a limit that the project cannot change, for example a law, 
 **Hard constraints:** [each limit, and who or what sets it]
 **Preferences:** [wishes that a better design can overrule]
 **Decision owner:** [the person who accepts the result]
-**Effort limit:** [a date for people, or a size limit for agents]
+**Effort limit:** [small or large size, and a date if people do the work]
+**Assumptions:** [each answer that the user did not give]
 ```
 
 **Exit condition:** the user accepts the hard constraints, or the brief shows them as assumptions.
@@ -70,20 +84,21 @@ A hard constraint is a limit that the project cannot change, for example a law, 
 
 1. Write the core value in one sentence. Do not name a product or a feature.
 2. List the assumptions of the industry, the team, and the user.
-3. Sort each assumption into fact, constraint, or convention.
-4. Give each convention a verdict: keep, change, or remove.
+3. Sort each assumption into fact, constraint, belief, or convention.
+4. Give each convention a verdict: keep, change, remove, or compete.
 5. Describe the smallest system that gives the core value.
 
-**Exit condition:** each convention has a verdict and a reason, and at least one verdict is "change" or "remove". If all verdicts are "keep", tell the user that a usual design process is sufficient.
+**Exit condition:** each convention has a verdict and a reason, and at least one verdict is not "keep". If all verdicts are "keep", tell the user that a usual design process is sufficient.
 
 ## Phase 3: Experience spec
 
-1. Describe one to three real moments of use. Include one moment of failure.
+1. Describe one to three real moments of use, and one moment of failure.
 2. Name two or three feelings that the moments must give.
 3. Change each feeling into limits that a person can measure or see.
-4. Write what the design does not try to do.
+4. Write one limit that tests the problem in the brief. This is the problem limit.
+5. Write what the design does not try to do.
 
-**Exit condition:** each limit has a test, and each limit traces back to a moment.
+**Exit condition:** each limit has a test and traces back to a moment. A design that does not solve the problem fails the problem limit.
 
 ## Phase 4: Barriers
 
@@ -97,7 +112,7 @@ A hard constraint is a limit that the project cannot change, for example a law, 
 
 ## Phase 5: Competing designs
 
-1. Select two directions that disagree about one important question.
+1. Select two directions that disagree about one important question. If a convention has the verdict "compete", use it as the question.
 2. Make one packet with the same facts for each designer.
 3. Start one new subagent for each design, at the same time. Use agents that do not see this conversation or the other design.
 4. Ask each designer for one page and one demo. A demo is the smallest thing that a person can try or look at.
@@ -108,12 +123,13 @@ If you cannot start subagents, follow the section "Work without subagents" in `r
 
 ## Phase 6: Selection
 
-1. Put each demo through the moments in the experience spec.
-2. Compare the designs with the three gates in `references/internal-competition.md`. Use the gates in order.
+1. For the large size, start a new subagent as the judge. For the small size, judge the designs yourself.
+2. Put each demo through the moments, and use the three gates in `references/internal-competition.md`.
 3. Select one winner. Do not mix the two designs into a third one.
 4. If a part of the other design obeys the adoption rule, add it to the winner.
 5. If the two designs fail the experience spec, select no winner. Go back to Phase 2 or Phase 3 with the new knowledge.
-6. Write `decision.md`.
+6. If no person tested the problem limit, call the decision provisional.
+7. Write `decision.md`.
 
 Then give the user a short summary: the winner, the primary reason, the largest risk, and the first step. The decision owner accepts or rejects the result.
 

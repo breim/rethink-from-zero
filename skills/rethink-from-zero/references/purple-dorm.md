@@ -12,15 +12,15 @@ Each designer gets one packet, and nothing more.
 
 | Put in the packet | Keep out of the packet |
 |-------------------|------------------------|
-| The core value | The other design, and the fact that it exists |
+| The problem and the core value | The other design, and the fact that it exists |
 | The facts from Phase 2 | The conventions, their verdicts, and the rebuilt system |
 | The full experience spec | Names and screens of competitors |
 | All hard constraints | Preferences, because the judge uses them in gate 3 |
-| Barriers, results, and fallbacks from Phase 4 | Your opinion about the best answer |
+| Technical limits and proof results from Phase 4 | Your opinion about the best answer |
 | One direction | The other direction |
 | The effort limit and the output format | The history of this conversation |
 
-The rebuilt system stays out because it already favors one answer. If it is your bold direction, write it only in the direction of that designer.
+The rebuilt system stays out because it already favors one answer. If it is your bold direction, write it only in the direction of that designer. A barrier can also show it, so write each barrier as a general technical limit.
 
 ## The limit of isolation
 
@@ -33,11 +33,13 @@ Replace each field in brackets. Send the prompt to a new subagent. Do not use a 
 ```markdown
 Design a solution for the problem below. This message contains all the information that you need.
 
+Problem: [sentence]
 Core value: [sentence]
 Facts: [list]
 Experience spec: [full text]
 Hard constraints: [list]
-Known barriers, results, and fallbacks: [list]
+Technical limits and proof results: [list]
+Effort limit: [words for the design, and type of demo]
 Your direction: [one direction, in one or two sentences]
 
 Rules:
@@ -48,7 +50,7 @@ Rules:
 - Read no files except the files in this list: [list, or "none"]
 
 Write these two outputs:
-1. [folder]/design.md, with a maximum of one page:
+1. [folder]/design.md, in the effort limit:
    - The core idea, in one sentence
    - Each moment, step by step
    - The parts of the system, and how they work together

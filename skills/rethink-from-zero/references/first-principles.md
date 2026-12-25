@@ -17,7 +17,7 @@ The weak sentence already contains a solution, so it protects that solution from
 
 ### 2. List the assumptions
 
-Write at least eight assumptions. The first ones are easy to find, and the useful ones usually come later. Look in these places:
+Write at least eight assumptions, or five for the small size. The first ones are easy to find, and the useful ones usually come later. Look in these places:
 
 - What does each product in this category have?
 - Which steps does the user do only because the system needs them?
@@ -31,6 +31,7 @@ Write at least eight assumptions. The first ones are easy to find, and the usefu
 |------|------|--------|
 | Fact | It is true for people, physics, or mathematics. | Keep it. |
 | Constraint | A named owner sets the limit, for example a law. | Move it to the hard constraints. |
+| Belief | Somebody says that it is true, but nobody checked it. | Test it in Phase 4, or question it. |
 | Convention | It is true only because products work that way today. | Question it. |
 
 ### 4. Question each convention
@@ -42,7 +43,7 @@ Answer these questions in order:
 3. Is there a different way to solve the problem?
 4. Can the design remove the problem fully?
 
-Then give a verdict: **keep**, **change**, or **remove**. Keep a convention when it solves a real problem better than the alternatives. A difference that does not help the user has no value.
+Then give a verdict: **keep**, **change**, **remove**, or **compete**. Use "compete" if you cannot decide without a demo. That convention becomes the question for Phase 5. Keep a convention when it solves a real problem better than the alternatives. A difference that does not help the user has no value.
 
 ### 5. Rebuild
 

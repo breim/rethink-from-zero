@@ -8,7 +8,7 @@ One design has nothing to compare with, so its weak points stay hidden. Two comp
 
 ### 1. Find the question
 
-Write the one question that the two designs answer differently. If the designs can agree on it, the competition gives no information.
+Write the one question that the two designs answer differently. Start with a convention that has the verdict "compete". If the designs can agree on it, the competition gives no information.
 
 ### 2. Select the directions
 
@@ -42,19 +42,46 @@ A demo lets people judge the experience, and a description lets them judge only 
 
 ## Select the winner (Phase 6)
 
-If you can start subagents, use a new one as the judge. The judge must not be a designer. Call the designs "A" and "B", and do not tell the judge which one is bold.
+For the large size, start a new subagent as the judge. The judge must not be a designer. Do not tell the judge which design is bold. Use this prompt:
+
+```markdown
+Judge two designs for the problem below. You did not make them.
+
+Problem: [sentence]
+Experience spec: [full text, with the problem limit]
+Hard constraints: [list]
+Preferences: [list]
+Design A: [paths to the design and its demo]
+Design B: [paths to the design and its demo]
+Gates: [copy the three gates]
+
+Rules:
+- Go through each demo for each moment, step by step.
+- Give a result and its evidence for each limit.
+- Do not make a third design.
+
+In your reply, give the table of gates, the winner, and the weak points of each design.
+```
 
 ### The three gates
 
-Use the gates in order. Go to the next gate only if the two designs pass the gate before it.
+Use the gates in order. Go to the next gate only if the gate before it does not decide.
 
 1. **Hard constraints.** A design that breaks one fails.
-2. **Experience spec.** Put each demo through each moment, and record pass or fail for each limit. A design that misses a limit fails.
+2. **Experience spec.** Put each demo through each moment, and record pass or fail for each limit. A design that misses a limit fails. If the two designs pass, compare their results for the problem limit. A clear difference decides.
 3. **Risk and cost.** Compare the open barriers, the cost to change the decision later, and the skills of the team. Then use the preferences in the brief.
 
 If one design passes a gate and the other fails it, the first design wins. Before you name it the winner, check it against all remaining gates.
 
 Do not add the gates into one score. A total score lets a low cost hide a bad experience.
+
+Gate 3 favors the safe design, because known parts have less risk. If gate 3 decides, write the result that would make the bold design win.
+
+### If no person can test the demos
+
+Go through each demo yourself, step by step. You can count actions, words, and seconds, so mark these results "simulated". You cannot know what people feel or do, so mark those limits "not tested".
+
+If the problem limit is "not tested", the decision is provisional. The first step is then a test of the two demos with real users. Give the user the two demos, not only the winner.
 
 ### The adoption rule
 
@@ -87,8 +114,10 @@ The winner is a start, not a finished product. Its details can change with each 
 | [each experience limit] | | |
 | Risk and cost | | |
 
+**Status:** [final, or provisional until a test with people]
 **Winner:** [A, B, or none]
 **Primary reason:** [the gate that decided, and the evidence]
+**What would change the winner:** [a test result]
 **Adopted from the other design:** [part, and the weakness that it repairs]
 **Largest risk:** [risk, and its fallback]
 **First step:** [one action, its owner, and its date]
@@ -105,7 +134,7 @@ The winner is a start, not a finished product. Its details can change with each 
 | Gate | Design A | Design B |
 |------|----------|----------|
 | Hard constraints | Pass | Pass |
-| One action with one hand, in less than 10 seconds | Fail: three fields | Pass |
+| One action with one hand, in less than 10 seconds (problem limit) | Fail: three fields | Pass |
 | The worker sees the payment date | Pass | Pass |
 | A report of a bad photo in less than 1 second | Pass | Pass: there is no photo |
 | Risk and cost | Not compared | Acceptable: the bank connection is an open barrier with a fallback |

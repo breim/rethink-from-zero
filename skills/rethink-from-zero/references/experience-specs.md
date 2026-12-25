@@ -8,7 +8,7 @@ An experience spec tells how the product must feel in a real moment. It then cha
 
 ### 1. Describe the moments
 
-Select one to three moments where the product is most important. Include one moment of failure, because people remember how a product fails.
+Select one to three moments where the product is most important. Then add one moment of failure, because a demo usually hides it.
 
 For each moment, write the time, the place, the person, and the goal. Add the detail that makes the moment difficult, for example one free hand or a slow network.
 
@@ -33,7 +33,15 @@ For time limits, start with the [response-time limits from Nielsen Norman Group]
 
 If a number does not come from the moment or from a source, do not write it.
 
-### 4. Write the anti-goals
+### 4. Write the problem limit
+
+One limit must test the problem in the brief. Mark it as the problem limit. Without it, a design can pass each limit and not solve the problem.
+
+- **Problem:** "New customers stop before they finish the setup."
+- **Weak limit:** "The setup has three screens or fewer." A customer can still stop.
+- **Problem limit:** "Four of five new customers finish the setup without help."
+
+### 5. Write the anti-goals
 
 Write what the design does not try to do. An anti-goal protects the moments from features that make them worse.
 
@@ -62,11 +70,15 @@ Write what the design does not try to do. An anti-goal protects the moments from
 |---------|-------|--------|------|
 | | | | |
 
+**Problem limit:** [the limit that tests the problem in the brief]
+
 ## Anti-goals
 [what the design does not try to do]
 ```
 
 ## Example: expense reports
+
+**Problem in the brief:** Workers delay their reports, and then lose the receipts.
 
 **Moment 1:** It is 21:10 at an airport exit. A worker pays for a taxi, with one hand on a suitcase.
 
@@ -79,6 +91,8 @@ Write what the design does not try to do. An anti-goal protects the moments from
 | Done | One action with one hand, in less than 10 seconds | 1 | Five people try it with a bag in one hand. |
 | Sure | The worker sees the payment date before they close the app. | 1 | Ask each person when the money arrives. |
 | Sure | The app reports a bad photo in less than 1 second. | Failure | Use ten bad photos. |
+
+**Problem limit:** The first limit. Workers delay a record that they cannot finish at once.
 
 **Anti-goals:** Detailed reports for finance are not a goal of this design.
 
