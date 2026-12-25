@@ -48,6 +48,7 @@ Write what the design does not try to do. An anti-goal protects the moments from
 ## Tests for the spec
 
 - **Trace test:** Ask "why" for each limit until you reach the moment. If you do not reach it, remove the limit.
+- **Reading test:** Read each limit as two different people. If it has two meanings, write it again.
 - **Swap test:** Think of a design with different technology that gives the same moments. If the spec rejects it, the spec describes a solution.
 - **Failure test:** Name a possible design that fails the spec. If you cannot, the limits are too weak.
 

@@ -37,8 +37,9 @@ If the user asks for a light process, or if the team can change the decision in 
 | Assumptions | Five | Eight or more |
 | Moments | One, and one of failure | Up to three, and one of failure |
 | Barriers | The largest one | All |
-| Each design | 200 words | One page |
-| Each demo | One static page, or a script of the moment | A demo that a person can operate |
+| Each design | 300 words | One page |
+| Each demo | One simple page with taps and no media, or a script of the moment | A demo that shows all moments |
+| Work of each designer | One draft and one check | As many drafts as the date permits |
 | Judge | You | A new subagent |
 
 Use two isolated designers for the two sizes. The comparison has no value without the isolation.
@@ -73,6 +74,7 @@ A hard constraint is a limit that the project cannot change, for example a law, 
 **People:** [who has the problem, and when]
 **Hard constraints:** [each limit, and who or what sets it]
 **Preferences:** [wishes that a better design can overrule]
+**Resources:** [content, systems, and skills that the team already has]
 **Decision owner:** [the person who accepts the result]
 **Effort limit:** [small or large size, and a date if people do the work]
 **Assumptions:** [each answer that the user did not give]

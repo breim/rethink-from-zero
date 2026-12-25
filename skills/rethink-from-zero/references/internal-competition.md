@@ -69,9 +69,15 @@ Use the gates in order. Go to the next gate only if the gate before it does not 
 
 1. **Hard constraints.** A design that breaks one fails.
 2. **Experience spec.** Put each demo through each moment, and record pass or fail for each limit. A design that misses a limit fails. If the two designs pass, compare their results for the problem limit. A clear difference decides.
-3. **Risk and cost.** Compare the open barriers, the cost to change the decision later, and the skills of the team. Then use the preferences in the brief.
+3. **Risk and cost.** Compare the open barriers, the cost to change the decision later, and the resources of the team. Then use the preferences in the brief.
 
 If one design passes a gate and the other fails it, the first design wins. Before you name it the winner, check it against all remaining gates.
+
+These rules apply to the results:
+
+- **Not tested:** this is not a pass and not a fail, so it cannot decide a gate.
+- **Two readings:** a limit with two meanings cannot decide a gate. Write the limit again, and then test the two designs again.
+- **Small miss:** the designer can repair it one time, if the core idea stays the same.
 
 Do not add the gates into one score. A total score lets a low cost hide a bad experience.
 
@@ -81,7 +87,7 @@ Gate 3 favors the safe design, because known parts have less risk. If gate 3 dec
 
 Go through each demo yourself, step by step. You can count actions, words, and seconds, so mark these results "simulated". You cannot know what people feel or do, so mark those limits "not tested".
 
-If the problem limit is "not tested", the decision is provisional. The first step is then a test of the two demos with real users. Give the user the two demos, not only the winner.
+If the problem limit is "not tested", the decision is provisional. The first step is then a test of the two demos with real users. If `barriers.md` has an open proof that can stop the project, do that proof first. Give the user the two demos, not only the winner.
 
 ### The adoption rule
 
@@ -91,7 +97,7 @@ The winner can take a part from the other design only if all three conditions ar
 - The core idea of the winner stays the same.
 - The team can remove the part later without a new design.
 
-A mix that fails this rule is a third design that nobody tested.
+Add the part to the demo of the winner before the next test. A mix that fails this rule is a third design that nobody tested.
 
 ### If there is no winner
 

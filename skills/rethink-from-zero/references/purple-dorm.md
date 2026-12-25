@@ -15,12 +15,12 @@ Each designer gets one packet, and nothing more.
 | The problem and the core value | The other design, and the fact that it exists |
 | The facts from Phase 2 | The conventions, their verdicts, and the rebuilt system |
 | The full experience spec | Names and screens of competitors |
-| All hard constraints | Preferences, because the judge uses them in gate 3 |
-| Technical limits and proof results from Phase 4 | Your opinion about the best answer |
+| The hard constraints, resources, and assumptions from the brief | Preferences, because the judge uses them in gate 3 |
+| General limits and proof results from Phase 4 | Your opinion about the best answer |
 | One direction | The other direction |
 | The effort limit and the output format | The history of this conversation |
 
-The rebuilt system stays out because it already favors one answer. If it is your bold direction, write it only in the direction of that designer. A barrier can also show it, so write each barrier as a general technical limit.
+The rebuilt system stays out because it already favors one answer. If it is your bold direction, write it only in the direction of that designer. A barrier can also show it, so write each barrier as a general limit of technology or people.
 
 ## The limit of isolation
 
@@ -38,15 +38,17 @@ Core value: [sentence]
 Facts: [list]
 Experience spec: [full text]
 Hard constraints: [list]
-Technical limits and proof results: [list]
-Effort limit: [words for the design, and type of demo]
+Resources: [list]
+Assumptions: [list]
+General limits and proof results: [list]
+Effort limit: [words for the design, type of demo, and number of drafts]
 Your direction: [one direction, in one or two sentences]
 
 Rules:
 - Follow your direction fully. Do not make a safe compromise.
 - Obey each hard constraint.
 - Research what is technically possible. Do not research products in this category.
-- If you use a known convention, name it and give the reason.
+- Stop when you reach the effort limit. Do not polish the demo.
 - Read no files except the files in this list: [list, or "none"]
 
 Write these two outputs:
@@ -55,6 +57,7 @@ Write these two outputs:
    - Each moment, step by step
    - The parts of the system, and how they work together
    - How the design meets each limit
+   - The known conventions that it uses, and the reasons
    - The weak points and the risks
 2. [folder]/demo.[type]: the smallest demo that shows the primary moment
 
@@ -76,6 +79,8 @@ If you cannot start subagents, use this sequence:
 If the user has two persons or two separate sessions, use them. They give better isolation than one agent.
 
 ## Checks before Phase 6
+
+If a check on a design fails, ask its designer for one correction.
 
 - [ ] The two packets are the same, except for the direction and the output folder.
 - [ ] Each packet contains all hard constraints.
