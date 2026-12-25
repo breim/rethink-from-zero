@@ -31,7 +31,7 @@ Write a feeling, not a feature. "One-click payment" is a feature. "I am sure tha
 
 For time limits, start with the [response-time limits from Nielsen Norman Group](https://www.nngroup.com/articles/response-times-3-important-limits/). A response in 0.1 second feels instant. A delay of 1 second keeps the flow of thought. After 10 seconds, the user loses attention.
 
-If a number does not come from the moment or from a source, do not write it.
+If a number does not come from the moment or from a source, mark it as an assumption.
 
 ### 4. Write the problem limit
 
@@ -90,10 +90,11 @@ Write what the design does not try to do. An anti-goal protects the moments from
 | Feeling | Limit | Moment | Test |
 |---------|-------|--------|------|
 | Done | One action with one hand, in less than 10 seconds | 1 | Five people try it with a bag in one hand. |
+| Done | Four of five workers finish the record before they put the phone away (assumption). | 1 | Watch five workers after a real payment. |
 | Sure | The worker sees the payment date before they close the app. | 1 | Ask each person when the money arrives. |
 | Sure | The app reports a bad photo in less than 1 second. | Failure | Use ten bad photos. |
 
-**Problem limit:** The first limit. Workers delay a record that they cannot finish at once.
+**Problem limit:** Four of five workers finish the record before they put the phone away. The first limit is not sufficient, because a worker can delay a fast action.
 
 **Anti-goals:** Detailed reports for finance are not a goal of this design.
 

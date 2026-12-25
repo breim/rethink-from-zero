@@ -1,6 +1,6 @@
 ---
 name: rethink-from-zero
-description: "Runs a six-phase design process for bold product and technical decisions: first principles, an experience spec, barrier research, isolated competing designs, and one winner. Use this skill when the user wants to challenge an industry convention, design a new type of product, or compare very different approaches to an open problem. Also use it for requests such as 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'build like the iPhone team', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient."
+description: "Runs a six-phase design process for bold product and technical decisions: first principles, an experience spec, barrier research, isolated competing designs, and one winner. Use this skill when the user wants to challenge an industry convention or design a new type of product. Use it also to compare very different approaches to an open problem. Typical requests are 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'build like the iPhone team', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient."
 ---
 
 # Rethink From Zero
@@ -30,7 +30,10 @@ Follow these rules in all phases:
 
 ## Select the size
 
-If the user asks for a light process, or if the team can change the decision in a few days, use the small size.
+Use the small size in these two cases:
+
+- The user asks for a light process.
+- The team can change the decision in a few days.
 
 | Part | Small size | Large size |
 |------|------------|------------|
@@ -38,7 +41,7 @@ If the user asks for a light process, or if the team can change the decision in 
 | Moments | One, and one of failure | Up to three, and one of failure |
 | Barriers | The largest one | All |
 | Each design | 300 words | One page |
-| Each demo | One simple page with taps and no media, or a script of the moment | A demo that shows all moments |
+| Each demo | One simple page with taps and no media, or a script of the moments | A demo that a person can operate |
 | Work of each designer | One draft and one check | As many drafts as the date permits |
 | Judge | You | A new subagent |
 
@@ -46,14 +49,14 @@ Use two isolated designers for the two sizes. The comparison has no value withou
 
 ## Start at a later phase
 
-Some requests need only one part of the process. In that case, write a short brief and go directly to the applicable phase.
+Some requests need only one part of the process. In that case, write a short brief and go directly to the applicable phase. Leave out the inputs of the phases that you did not do.
 
 | The user says | Go to |
 |---------------|-------|
 | "Everyone does it this way" | Phase 2 |
 | "We do not know what to require" | Phase 3 |
 | "This is impossible" | Phase 4 |
-| "We have two good options" | Phase 5, then Phase 6 |
+| "We have two good options" | Phase 3, then Phase 5 and Phase 6, with the two options as the directions |
 
 ## Phase 1: Fit check
 
@@ -117,7 +120,7 @@ A hard constraint is a limit that the project cannot change, for example a law, 
 1. Select two directions that disagree about one important question. If a convention has the verdict "compete", use it as the question.
 2. Make one packet with the same facts for each designer.
 3. Start one new subagent for each design, at the same time. Use agents that do not see this conversation or the other design.
-4. Ask each designer for one page and one demo. A demo is the smallest thing that a person can try or look at.
+4. Ask each designer for one design and one demo, in the effort limit. The demo must show each moment in the experience spec.
 
 If you cannot start subagents, follow the section "Work without subagents" in `references/purple-dorm.md`.
 

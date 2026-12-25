@@ -26,12 +26,12 @@ Use two designs. Add a third one only if the question has a third real answer.
 
 - Give the same packet to each designer. Change only the direction.
 - Give each designer the same effort limit.
-- Ask each designer for the same output: one page and one demo.
+- Ask each designer for the same output: one design and one demo.
 - Start the designers at the same time.
 
 ### 4. Ask for a demo
 
-A demo lets people judge the experience, and a description lets them judge only the words. Use the smallest demo that shows the primary moment:
+A demo lets people judge the experience, and a description lets them judge only the words. Use the smallest demo that shows each moment in the experience spec:
 
 | Design | Possible demo |
 |--------|---------------|
@@ -51,9 +51,11 @@ Problem: [sentence]
 Experience spec: [full text, with the problem limit]
 Hard constraints: [list]
 Preferences: [list]
+Resources: [list]
+Open barriers and fallbacks: [list]
 Design A: [paths to the design and its demo]
 Design B: [paths to the design and its demo]
-Gates: [copy the three gates]
+Gates: [copy the three gates and the rules for the results]
 
 Rules:
 - Go through each demo for each moment, step by step.
@@ -140,14 +142,17 @@ The winner is a start, not a finished product. Its details can change with each 
 | Gate | Design A | Design B |
 |------|----------|----------|
 | Hard constraints | Pass | Pass |
-| One action with one hand, in less than 10 seconds (problem limit) | Fail: three fields | Pass |
+| One action with one hand, in less than 10 seconds | Fail: three fields | Pass |
 | The worker sees the payment date | Pass | Pass |
 | A report of a bad photo in less than 1 second | Pass | Pass: there is no photo |
+| Four of five workers finish the record (problem limit) | Not tested | Not tested |
 | Risk and cost | Not compared | Acceptable: the bank connection is an open barrier with a fallback |
 
+**Status:** Provisional until a test with people.
 **Winner:** Design B.
-**Primary reason:** Design A fails gate 2, because the form needs two hands.
+**Primary reason:** Design A fails gate 2, because the form needs two hands. The form is its core idea, so this is not a small miss.
+**What would change the winner:** Workers ignore the question of Design B, but they finish the form of Design A.
 **Adopted from Design A:** The photo of the receipt for cash payments. Design B has no answer for cash.
 **Largest risk:** The bank sends the payment data late. The fallback is a daily list of open payments.
-**First step:** Ten workers try the question for one week.
+**First step:** Five workers use the two demos after a real payment.
 **Stop condition:** More than 10% of the payments need a manual correction.

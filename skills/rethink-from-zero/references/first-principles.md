@@ -82,7 +82,7 @@ Use one of these questions:
 | Assumption | Type | Problem that it solves | Verdict | Reason |
 |------------|------|------------------------|---------|--------|
 | Tax rules need a receipt. | Constraint | Proof of the cost | Keep | The law sets it. |
-| The worker writes a report. | Convention | Finance needs the amount and the purpose. | Remove | The card payment already has the amount. |
+| The worker writes a report. | Convention | Finance needs the amount and the purpose. | Compete | The card payment has the amount, but not the purpose. |
 | A manager approves each expense. | Convention | Control of fraud | Change | Rules can approve small amounts. |
 
 **Rebuilt system:** The card payment starts the record. The worker adds only the data that the system cannot know.

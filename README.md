@@ -15,7 +15,7 @@ Use it when a convention blocks your goal, or when usual brainstorming gives you
 | 5. Competing designs | Two designs with demos, from isolated designers |
 | 6. Selection | One winner, a first step, and a stop condition |
 
-The skill works with all agents that can read a `SKILL.md` file. It gives better isolation with agents that can start subagents.
+The tests of this skill used Claude Code. Other agents that read `SKILL.md` files can install it, but nobody tested them. The isolation is better with agents that can start subagents.
 
 ## Install
 

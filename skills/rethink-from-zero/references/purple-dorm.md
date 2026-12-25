@@ -59,7 +59,7 @@ Write these two outputs:
    - How the design meets each limit
    - The known conventions that it uses, and the reasons
    - The weak points and the risks
-2. [folder]/demo.[type]: the smallest demo that shows the primary moment
+2. [folder]/demo.[type]: the smallest demo that shows each moment in the experience spec
 
 In your reply, give only the two paths and the core idea.
 ```
