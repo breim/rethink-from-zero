@@ -19,10 +19,10 @@ The tests of this skill used Claude Code. Other agents that read `SKILL.md` file
 
 ## Install
 
-Clone this repository. Then run this command in the project where you want the skill:
+Run this command in the project where you want the skill:
 
 ```bash
-npx skills add /path/to/this/repository --skill rethink-from-zero
+npx skills add breim/rethink-from-zero
 ```
 
 You can also copy the folder `skills/rethink-from-zero` into the skills folder of your agent. For Claude Code, this folder is `~/.claude/skills`.
