@@ -1,9 +1,9 @@
 ---
-name: build-like-iphone-team
-description: "Runs a six-phase design process for bold product and technical decisions: first principles, an experience spec, barrier research, isolated competing designs, and one winner. Use this skill when the user wants to challenge an industry convention, design a new type of product, or compare very different approaches to an open problem. Also use it for requests such as 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'think like Apple', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient."
+name: rethink-from-zero
+description: "Runs a six-phase design process for bold product and technical decisions: first principles, an experience spec, barrier research, isolated competing designs, and one winner. Use this skill when the user wants to challenge an industry convention, design a new type of product, or compare very different approaches to an open problem. Also use it for requests such as 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'build like the iPhone team', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient."
 ---
 
-# Build Like the Original iPhone Team
+# Rethink From Zero
 
 This skill changes five habits of the original iPhone team into a design process. The process ends with one selected design, the evidence for it, and a first step.
 

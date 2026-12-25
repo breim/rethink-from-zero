@@ -1,4 +1,4 @@
-# Build Like the Original iPhone Team
+# Rethink From Zero
 
 This repository contains an agent skill for bold product and technical decisions. The skill changes five habits of the original iPhone team into a process with six phases.
 
@@ -22,14 +22,14 @@ The skill works with all agents that can read a `SKILL.md` file. It gives better
 Clone this repository. Then run this command in the project where you want the skill:
 
 ```bash
-npx skills add /path/to/this/repository --skill build-like-iphone-team
+npx skills add /path/to/this/repository --skill rethink-from-zero
 ```
 
-You can also copy the folder `skills/build-like-iphone-team` into the skills folder of your agent. For Claude Code, this folder is `~/.claude/skills`.
+You can also copy the folder `skills/rethink-from-zero` into the skills folder of your agent. For Claude Code, this folder is `~/.claude/skills`.
 
 ## Use
 
-Type `/build-like-iphone-team` and your problem, or describe the problem in your own words. For example:
+Type `/rethink-from-zero` and your problem, or describe the problem in your own words. For example:
 
 - "Rethink our onboarding from zero. Everyone uses a five-step wizard, and I do not know why."
 - "My team says that offline search is impossible on a phone. Is that true?"
@@ -38,7 +38,7 @@ Type `/build-like-iphone-team` and your problem, or describe the problem in your
 ## Files
 
 ```text
-skills/build-like-iphone-team/
+skills/rethink-from-zero/
 ├── SKILL.md
 └── references/
     ├── first-principles.md
@@ -51,10 +51,11 @@ skills/build-like-iphone-team/
 
 ## Origin
 
-Frad LEE wrote the original skill in [FradSer/dotclaude](https://github.com/FradSer/dotclaude). The author removed it in [commit 985e871](https://github.com/FradSer/dotclaude/commit/985e871) on 2026-05-21. The page on skills.sh stayed online, but its install command finds no skill.
+Frad LEE wrote the original skill, `build-like-iphone-team`, in [FradSer/dotclaude](https://github.com/FradSer/dotclaude). The author removed it in [commit 985e871](https://github.com/FradSer/dotclaude/commit/985e871) on 2026-05-21. The page on skills.sh stayed online, but its install command finds no skill.
 
-This version keeps the name and the five principles. These are the differences:
+This version keeps the five principles. These are the differences:
 
+- **A new name.** The name tells when to use the skill, and it does not match the page that has no skill.
 - **A full process.** The original files referred to phases that did not exist.
 - **Direct use.** The original skill worked only when a different skill loaded it.
 - **No missing tools.** The original needed tools that many agents do not have.
