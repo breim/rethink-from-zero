@@ -1,5 +1,7 @@
 # Rethink From Zero
 
+![Two closed rooms. A usual chair is in the dark room, and a new chair with the shape of a zero is in the lit room.](assets/cover.png)
+
 This repository contains an agent skill for bold product and technical decisions. The skill changes five habits of the original iPhone team into a process with six phases.
 
 Use it when a convention blocks your goal, or when usual brainstorming gives you only small ideas. Do not use it for bug fixes or small improvements.
