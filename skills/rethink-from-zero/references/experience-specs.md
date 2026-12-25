@@ -1,10 +1,10 @@
 # Experience Specs
 
-Use this reference in Phase 3. The input is `first-principles.md`. The output is `experience-spec.md`.
+**Define the product in human moments, not in technical metrics.**
 
-An experience spec tells how the product must feel in a real moment. It then changes that feeling into limits. In Phase 6, these limits select the winner, so make them clear enough to fail a design.
+Say how the product must feel in a real moment. Then change that feeling into limits. Use the limits while you build. If the thing that you built misses one, it is not ready.
 
-## Method
+## How to think
 
 ### 1. Describe the moments
 
@@ -14,7 +14,7 @@ For each moment, write the time, the place, the person, and the goal. Add the de
 
 ### 2. Name the feelings
 
-Select two or three feelings for the full spec. More feelings make the spec weak, because each design can then satisfy some of them.
+Select two or three feelings for the product. With more feelings, each design can satisfy some of them, and none is strong.
 
 Write a feeling, not a feature. "One-click payment" is a feature. "I am sure that I paid" is a feeling, and more than one design can give it.
 
@@ -35,51 +35,26 @@ If a number does not come from the moment or from a source, mark it as an assump
 
 ### 4. Write the problem limit
 
-One limit must test the problem in the brief. Mark it as the problem limit. Without it, a design can pass each limit and not solve the problem.
+One limit must test the problem itself. This is the problem limit. Without it, a design can pass each limit and not solve the problem.
 
 - **Problem:** "New customers stop before they finish the setup."
 - **Weak limit:** "The setup has three screens or fewer." A customer can still stop.
 - **Problem limit:** "Four of five new customers finish the setup without help."
 
-### 5. Write the anti-goals
+### 5. Say what you leave out
 
-Write what the design does not try to do. An anti-goal protects the moments from features that make them worse.
+Say what the design does not try to do. An anti-goal protects the moments from features that make them worse.
 
-## Tests for the spec
+## Tests for the limits
 
 - **Trace test:** Ask "why" for each limit until you reach the moment. If you do not reach it, remove the limit.
 - **Reading test:** Read each limit as two different people. If it has two meanings, write it again.
-- **Swap test:** Think of a design with different technology that gives the same moments. If the spec rejects it, the spec describes a solution.
-- **Failure test:** Name a possible design that fails the spec. If you cannot, the limits are too weak.
-
-## Template
-
-```markdown
-# Experience spec: [project]
-
-## Moment 1: [name]
-[Time, place, person, goal, and the detail that makes it difficult]
-
-## Moment of failure: [name]
-[What goes wrong, and what the person must feel and know]
-
-## Feelings
-[two or three]
-
-## Limits
-| Feeling | Limit | Moment | Test |
-|---------|-------|--------|------|
-| | | | |
-
-**Problem limit:** [the limit that tests the problem in the brief]
-
-## Anti-goals
-[what the design does not try to do]
-```
+- **Swap test:** Think of a design with different technology that gives the same moments. If your limits reject it, they describe a solution.
+- **Failure test:** Name a possible design that fails the limits. If you cannot, the limits are too weak.
 
 ## Example: expense reports
 
-**Problem in the brief:** Workers delay their reports, and then lose the receipts.
+**Problem:** Workers delay their reports, and then lose the receipts.
 
 **Moment 1:** It is 21:10 at an airport exit. A worker pays for a taxi, with one hand on a suitcase.
 

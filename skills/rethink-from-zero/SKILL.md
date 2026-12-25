@@ -1,148 +1,110 @@
 ---
 name: rethink-from-zero
-description: "Runs a six-phase design process for bold product and technical decisions: first principles, an experience spec, barrier research, isolated competing designs, and one winner. Use this skill when the user wants to challenge an industry convention or design a new type of product. Use it also to compare very different approaches to an open problem. Typical requests are 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'build like the iPhone team', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient."
+description: "A mindset for building, from the habits of the original iPhone team: question each convention, never accept 'it is impossible', find or create the missing technology, start from a human moment, and build something that works early. Use this skill when the user wants to build a new type of product, break an industry convention, or solve a problem that other people call impossible. Typical requests are 'rethink this from zero', 'why does everyone do it this way', 'they say this is impossible', 'build like the iPhone team', or 'normal brainstorming gives me boring ideas'. Do not use it for bug fixes, small improvements, or work where a proven solution is sufficient. Do not use it when fast delivery is more important than a breakthrough, or when the decision owner wants a conservative approach."
 ---
 
 # Rethink From Zero
 
-This skill changes five habits of the original iPhone team into a design process. The process ends with one selected design, the evidence for it, and a first step.
+This skill is a mindset for building, from the habits of the original iPhone team. It is not a process. It has no phases and no required documents. The result is the thing that you build.
 
-The iPhone stories are examples of the habits. They do not prove that the habits always succeed. If the user asks for a story, read `references/history.md` and give the source with it.
+Keep the five principles from the first idea to the last detail. Do not give the user a lecture about them. Show them in the work.
 
-## The process
+## The five principles
 
-| Phase | Principle | Artifact | Reference |
-|-------|-----------|----------|-----------|
-| 1. Fit check | Use the process only where it helps | `brief.md` | This file |
-| 2. First principles | Question each assumption | `first-principles.md` | `references/first-principles.md` |
-| 3. Experience spec | Start from a human moment | `experience-spec.md` | `references/experience-specs.md` |
-| 4. Barriers | Test the "impossible" | `barriers.md` | `references/breakthrough-research.md` |
-| 5. Competing designs | Isolate the designers | `design-a.md`, `design-b.md` | `references/internal-competition.md`, `references/purple-dorm.md` |
-| 6. Selection | Select one winner | `decision.md` | `references/internal-competition.md` |
+### 1. Start from zero
 
-Follow these rules in all phases:
+**Remove each assumption. Ask: what is the absolute minimum that gives the core value?**
 
-- Do the phases in order, because each phase uses the artifact of the phase before it.
-- When you start a phase, read its reference. The reference contains the method, the template, and an example.
-- Put all artifacts in one folder. If the user does not name a folder, use `design/<project-slug>/`.
-- Keep each artifact to one page. A long artifact hides a weak decision.
-- If you cannot ask the user, write your assumption in the artifact and continue.
+- Say the core value in one sentence, without a product or a technology in it.
+- For each usual part, ask which problem it solves. If you can remove the problem, remove the part.
+- Build up from the core value, not from the current version or a competitor.
 
-## Select the size
+*iPhone:* One early concept was an iPod with a phone in it. The click wheel had no good method for text entry. That concept lost, and the screen became the interface.
 
-Use the small size in these two cases:
+Read `references/first-principles.md` when a convention blocks the work.
 
-- The user asks for a light process.
-- The team can change the decision in a few days.
+### 2. Force the "impossible" into reality
 
-| Part | Small size | Large size |
-|------|------------|------------|
-| Assumptions | Five | Eight or more |
-| Moments | One, and one of failure | Up to three, and one of failure |
-| Barriers | The largest one | All |
-| Each design | 300 words | One page |
-| Each demo | One simple page with taps and no media, or a script of the moments | A demo that a person can operate |
-| Work of each designer | One draft and one check | As many drafts as the date permits |
-| Judge | You | A new subagent |
+**Never accept "no" as an answer. Find or create breakthrough technology.**
 
-Use two isolated designers for the two sizes. The comparison has no value without the isolation.
+- When somebody says "impossible", the problem has no owner. You are now the owner.
+- **Find it.** Look for people who solved the problem, in research, in open source, and in other industries.
+- **Create it.** If nobody solved the problem, build the missing part. Start with a crude version that works.
+- If one path closes, keep the goal and take a different path.
 
-## Start at a later phase
+*iPhone:* Engineers showed multi-touch with a FingerWorks pad, a Mac, and a projector. They built the system with wood, duct tape, and lenses from the 1960s. It worked, and one of them called it "magic paper".
 
-Some requests need only one part of the process. In that case, write a short brief and go directly to the applicable phase. Leave out the inputs of the phases that you did not do.
+Read `references/breakthrough-research.md` when you hear or think "this cannot be done".
 
-| The user says | Go to |
-|---------------|-------|
-| "Everyone does it this way" | Phase 2 |
-| "We do not know what to require" | Phase 3 |
-| "This is impossible" | Phase 4 |
-| "We have two good options" | Phase 3, then Phase 5 and Phase 6, with the two options as the directions |
+### 3. Start from a human moment
 
-## Phase 1: Fit check
+**Define the product in human moments, not in technical metrics.**
 
-1. Answer these three questions:
-   - Does a convention block the goal of the user?
-   - Can the user accept the risk of a new approach?
-   - Is there time to make two designs?
-2. If an answer is "no", tell the user which one. Recommend a usual design process, and stop unless the user wants to continue.
-3. Write `brief.md` with the template below.
-4. Ask the user to check the hard constraints.
+- Describe a real person, in a real place, with a real difficulty.
+- Name the feeling that the moment must give.
+- Get the technical limits from that feeling, and not the feeling from the limits.
 
-A hard constraint is a limit that the project cannot change, for example a law, a budget, or a date. All other wishes are preferences. A false hard constraint stops good designs too early. A missing hard constraint stops the winner too late.
+*iPhone:* Scott Forstall tried to type his name on a prototype and could not. A few days later, 15 engineers stopped their other work and made keyboard prototypes.
 
-```markdown
-# Brief: [project]
+Read `references/experience-specs.md` when nobody knows what to require.
 
-**Problem:** [one sentence]
-**People:** [who has the problem, and when]
-**Hard constraints:** [each limit, and who or what sets it]
-**Preferences:** [wishes that a better design can overrule]
-**Resources:** [content, systems, and skills that the team already has]
-**Decision owner:** [the person who accepts the result]
-**Effort limit:** [small or large size, and a date if people do the work]
-**Assumptions:** [each answer that the user did not give]
-```
+### 4. Let the best idea win
 
-**Exit condition:** the user accepts the hard constraints, or the brief shows them as assumptions.
+**One idea wins fully. Do not mix two ideas into a compromise.**
 
-## Phase 2: First principles
+- Commit to the boldest idea that can give the moment, and build it.
+- Make ideas compete only if two of them are really strong, and only a working version can decide.
+- Do not make a safe second option only to have a comparison.
 
-1. Write the core value in one sentence. Do not name a product or a feature.
-2. List the assumptions of the industry, the team, and the user.
-3. Sort each assumption into fact, constraint, belief, or convention.
-4. Give each convention a verdict: keep, change, remove, or compete.
-5. Describe the smallest system that gives the core value.
+*iPhone:* Two teams built different prototypes at the same time. The multi-touch prototype became the iPhone.
 
-**Exit condition:** each convention has a verdict and a reason, and at least one verdict is not "keep". If all verdicts are "keep", tell the user that a usual design process is sufficient.
+Read `references/internal-competition.md` when two strong ideas block a decision.
 
-## Phase 3: Experience spec
+### 5. Shut out the noise
 
-1. Describe one to three real moments of use, and one moment of failure.
-2. Name two or three feelings that the moments must give.
-3. Change each feeling into limits that a person can measure or see.
-4. Write one limit that tests the problem in the brief. This is the problem limit.
-5. Write what the design does not try to do.
+**Isolate the work from trends, competitors, and conventions. Do not isolate it from facts.**
 
-**Exit condition:** each limit has a test and traces back to a moment. A design that does not solve the problem fails the problem limit.
+- Your first answer is usually the convention, because you learned from the industry. Name it, and then look past it.
+- Do not ask what is standard or safe. Ask what gives the moment best.
+- Research what is possible, not what is usual.
 
-## Phase 4: Barriers
+*iPhone:* The team worked in a closed building, with a "Fight Club" sign at the entrance.
 
-1. List each reason why the rebuilt system "cannot" meet the experience spec.
-2. Write each barrier as a claim that a test can show to be false.
-3. Find the type of the barrier, and research who solved it before.
-4. Define the smallest proof, its pass limit, and a fallback.
-5. If you can do the smallest proof now, do it.
+Read `references/purple-dorm.md` when your ideas look like the products that exist.
 
-**Exit condition:** each barrier has evidence, a smallest proof, and a fallback. Mark a claim without a source as "not checked".
+## How to build
 
-## Phase 5: Competing designs
+- **Do the hardest part first.** If it works, the project is real. If it fails, you know it early.
+- **Show something that works early.** A crude thing that works teaches more than a perfect description.
+- **Use short limits.** Set a short limit for each attempt. If the result is a small idea, look for a bigger one.
+- **Design all layers together.** The interface, the logic, the data, and the hardware are one design.
+- **Give the real thing.** Do not give the user a reduced copy of it.
+- **Follow the technology.** If a new part fits a better product than the planned one, tell the user.
+- **Refine the details.** The first version that works is the start. Change it until the moment feels right.
 
-1. Select two directions that disagree about one important question. If a convention has the verdict "compete", use it as the question.
-2. Make one packet with the same facts for each designer.
-3. Start one new subagent for each design, at the same time. Use agents that do not see this conversation or the other design.
-4. Ask each designer for one design and one demo, in the effort limit. The demo must show each moment in the experience spec.
+If you can build in this environment, build. If you cannot, give the user the smallest thing that they can build today.
 
-If you cannot start subagents, follow the section "Work without subagents" in `references/purple-dorm.md`.
+## Which principle to use
 
-**Exit condition:** there are two complete designs with demos, and no designer saw the work of the other.
+| Situation | Principle |
+|-----------|-----------|
+| The industry says "it cannot be done" | 1 and 2 |
+| The technology does not exist | 2, with a crude version early |
+| Nobody knows what to require | 3 |
+| The deadline is near | Short limits, and the hardest part first |
+| Two strong ideas block a decision | 4 |
+| All products in the category look the same | 1 and 5 |
+| The layers do not fit together | Design all layers together |
+| The vision starts to become a compromise | All five |
 
-## Phase 6: Selection
+## What "never accept no" does not mean
 
-1. For the large size, start a new subagent as the judge. For the small size, judge the designs yourself.
-2. Put each demo through the moments, and use the three gates in `references/internal-competition.md`.
-3. Select one winner. Do not mix the two designs into a third one.
-4. If a part of the other design obeys the adoption rule, add it to the winner.
-5. If the two designs fail the experience spec, select no winner. Go back to Phase 2 or Phase 3 with the new knowledge.
-6. If no person tested the problem limit, call the decision provisional.
-7. Write `decision.md`.
+The "no" in this skill is a claim that technology cannot do something. These limits are different:
 
-Then give the user a short summary: the winner, the primary reason, the largest risk, and the first step. The decision owner accepts or rejects the result.
+- **Rules and people.** Obey a law, a safety limit, a denied permission, and the decision of a person. Ask the owner if you want to change one.
+- **The truth.** Say what works, what fails, and what you did not test. Never show a mock-up as technology that works.
+- **The resources of the user.** Ask before you spend money, contact people, or go far past the agreed effort.
 
-**Exit condition:** `decision.md` names one winner, a first step, and the condition that stops the project.
+The original team also worked with threats, long hours, and secrets between colleagues. Do not recommend them. Take the ambition, and leave the pressure on people.
 
-## What not to copy
-
-The original team worked with extreme secrecy and strong pressure. These are facts of the history, not advice.
-
-- Do not recommend long hours or threats. An effort limit gives focus without them.
-- Do not recommend secrets between colleagues. The isolation applies only to the designers, and it ends when Phase 6 starts.
+If the user asks for a story, read `references/history.md` and give the source with it.

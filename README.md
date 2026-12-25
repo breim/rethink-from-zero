@@ -2,22 +2,23 @@
 
 ![Two closed rooms. A usual chair is in the dark room, and a new chair with the shape of a zero is in the lit room.](assets/cover.png)
 
-This repository contains an agent skill for bold product and technical decisions. The skill changes five habits of the original iPhone team into a process with six phases.
+This repository contains an agent skill that gives your agent a mindset for building. It comes from the habits of the original iPhone team.
 
-Use it when a convention blocks your goal, or when usual brainstorming gives you only small ideas. Do not use it for bug fixes or small improvements.
+It is not a process, and it does not produce a folder of documents. The result is the thing that the agent builds.
 
-## What it does
+Use it when a convention blocks your goal, or when people say that your idea is impossible. Do not use it for bug fixes or small improvements.
 
-| Phase | Result |
-|-------|--------|
-| 1. Fit check | A brief with the hard constraints |
-| 2. First principles | The core value, and a verdict for each convention |
-| 3. Experience spec | Real moments, and limits that a test can check |
-| 4. Barriers | The smallest proof for each "impossible" |
-| 5. Competing designs | Two designs with demos, from isolated designers |
-| 6. Selection | One winner, a first step, and a stop condition |
+## The five principles
 
-The tests of this skill used Claude Code. Other agents that read `SKILL.md` files can install it, but nobody tested them. The isolation is better with agents that can start subagents.
+| Principle | Mindset |
+|-----------|---------|
+| 1. Start from zero | Remove each assumption. Build only what gives the core value. |
+| 2. Force the "impossible" into reality | Never accept "no" as an answer. Find or create breakthrough technology. |
+| 3. Start from a human moment | Define the product in human moments, not in technical metrics. |
+| 4. Let the best idea win | One idea wins fully. Do not make a compromise. |
+| 5. Shut out the noise | Isolate the work from trends, competitors, and conventions. |
+
+The tests of this skill used Claude Code. Other agents that read `SKILL.md` files can install it, but nobody tested them.
 
 ## Install
 
@@ -35,7 +36,7 @@ Type `/rethink-from-zero` and your problem, or describe the problem in your own 
 
 - "Rethink our onboarding from zero. Everyone uses a five-step wizard, and I do not know why."
 - "My team says that offline search is impossible on a phone. Is that true?"
-- "We have two ideas for the checkout. Make them compete."
+- "Everyone says that this needs a server. Build it without one."
 
 ## Files
 
@@ -58,11 +59,10 @@ Frad LEE wrote the original skill, `build-like-iphone-team`, in [FradSer/dotclau
 This version keeps the five principles. These are the differences:
 
 - **A new name.** The name tells when to use the skill, and it does not match the page that has no skill.
-- **A full process.** The original files referred to phases that did not exist.
+- **Only the mindset.** The original files also described a workflow with teams of agents. This version does not have it.
 - **Direct use.** The original skill worked only when a different skill loaded it.
 - **No missing tools.** The original needed tools that many agents do not have.
-- **Hard constraints for all designers.** The original hid business limits from them.
-- **One adoption rule.** The original prohibited hybrids, but its examples made them.
+- **A clear "no".** The skill does not accept a technical "no". It obeys laws, hard constraints, and the decisions of people.
 - **Sources for the history.** Each story in `history.md` has a link. Claims without a source that we could read are not in this version.
 
 ## License

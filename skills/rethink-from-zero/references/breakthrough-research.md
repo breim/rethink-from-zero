@@ -1,86 +1,79 @@
 # Breakthrough Research
 
-Use this reference in Phase 4. The input is `first-principles.md` and `experience-spec.md`. The output is `barriers.md`.
+**Never accept "no" as an answer. Find or create breakthrough technology.**
 
-The word "impossible" often means "nobody here tried it". Sometimes it is true. This phase finds the difference at a low cost.
+"Impossible" usually means "nobody here did it". It is the start of the work, not the end.
 
-## Method
+## Find what is behind the "no"
 
-### 1. Write the barrier as a claim
+Ask who says it, and why. The reason tells you what to do next.
 
-Use this form: "[System] cannot [result], because [reason]." A claim with a reason can be false, and a general doubt cannot.
+| Behind the "no" | What to do |
+|-----------------|------------|
+| Habit: nobody tried | Try it now, with the crudest version that can work. |
+| Fear: the risk looks too large | Make the first step so small that nobody can fear it. |
+| Knowledge: the solution is outside the team | Learn it, get it, or work with the people who have it. |
+| Capacity: it works, but not at the necessary volume | Start with one case that works. Then find a partner for the volume. |
+| Cost: it works, but the price is too high | Use it only in the moment that needs it, or create a cheaper method. |
+| Nature: physics or mathematics prevents this path | Close the path and keep the goal. Find a different path to the same moment. |
+| Rule: a law or a person prevents it | This is not a technology problem. Ask the owner of the rule. |
 
-- Weak: "Receipt scans are unreliable."
-- Strong: "Software cannot read a damaged taxi receipt, because the print is too light."
+Do not accept a general doubt. "Voice is unreliable" gives you nothing to solve. "The model loses names in a noisy car" gives you a problem to attack.
 
-### 2. Find the type
+## Find it
 
-| Type | Question | Usual answer |
-|------|----------|--------------|
-| Nature | Does physics or mathematics prevent it? | Change the goal. |
-| Rule | Does a law, a contract, or a policy prevent it? | Ask the owner of the rule. |
-| Knowledge | Does the solution exist outside the team? | Learn it, buy it, or find a partner. |
-| Capacity | Does it work, but not at the necessary volume? | Start smaller, or find a partner. |
-| Cost | Does it work, but not at an acceptable price? | Use it only in the moment that needs it. |
-| Habit | Did nobody try? | Do the smallest proof now. |
-
-### 3. Research
-
-Look for persons who already solved the problem, frequently in a different industry. Use web search if you have it. Good places are:
+Somebody possibly solved the problem already, frequently in a different industry. Look for work that is not in a product yet:
 
 - Research papers, and the code that comes with them
 - Open-source projects, and their open issues
 - Patents, and the products of small companies
 - Products from a different category with the same problem
 
-Record a link for each claim. Give each solution one maturity level:
+Search for the problem, not for the category. A search for the category gives you the conventions again.
 
-1. **Idea:** a paper or a plan
-2. **Demo:** it works in a controlled test
-3. **Production:** other people use it each day
-4. **Available:** this team can get it, with a known price and license
+A claim from the seller of a technology is not proof. Run it, or find a test from a different source.
 
-A claim from the seller of a technology is not proof. Look for a test from a different source.
+## Adapt it
 
-### 4. Define the smallest proof
+A technology that is almost correct is a good start. Ask what stops it from working here. Then change that part:
 
-The smallest proof is the cheapest test that can show the claim to be false. Write the pass limit before the test. If you write it after the test, all results look good.
+- Join two known parts that nobody joined before.
+- Move the work to a different place, for example from the server to the device.
+- Move the work to a different time, for example to the minute before the tap.
+- Limit the problem to the one moment that is important. A hard general problem can have an easy special case.
 
-If you can do the test now, do it and record the result. If not, write who can do it and what they need.
+## Create it
 
-### 5. Define the fallback
+If you find nothing that works, build it. Do not stop at "no solution exists".
 
-Write what the design does if the proof fails. A barrier without a fallback is a risk for the full project, so tell the user about it.
+1. **Name the missing part.** Write one sentence: "If we had [part], the moment would work."
+2. **Build the crudest version that is real.** Ugly, slow, and expensive are acceptable. False is not acceptable.
+3. **Put it in the moment.** Let a person use it, or run it on real data. Look at what happens, not at what you expected.
+4. **Attack the worst weakness.** Then run it again. Continue until the moment works.
 
-## Template
+Each failure closes one path and tells you about the next one. Write what you learned, change the approach, and try again. The same attempt two times is not persistence.
 
-```markdown
-# Barriers: [project]
-
-## [Barrier name]
-
-**Claim:** [system] cannot [result], because [reason].
-**Type:** [nature, rule, knowledge, capacity, cost, or habit]
-**Evidence for the claim:** [link, or "not checked"]
-**Evidence against the claim:** [link, or "not checked"]
-**Best solution and maturity:** [solution, level 1 to 4]
-**Smallest proof:** [test, pass limit, and owner]
-**Result:** [pass, fail, or not done]
-**Fallback:** [what the design does if the proof fails]
-```
+When many attempts fail, go back to the goal. Ask which assumption is the same in all of them. That assumption is usually the real barrier.
 
 ## Example: expense reports
 
-**Claim:** Software cannot read a damaged taxi receipt, because the print is too light.
-**Type:** Habit. The team did not test it.
-**Best solution and maturity:** A text-recognition service, level 4.
-**Smallest proof:** Read the total and the date from 50 real receipts. The proof passes with 45 or more correct results. Below that number, corrections use more time than the form saves.
-**Result:** Not done. Finance must supply the 50 receipts.
-**Fallback:** The worker types only the total.
+**The "no":** "Software cannot read a damaged taxi receipt."
 
-## Checks before Phase 5
+**Behind it:** Habit. The team had one bad experience, years ago, and nobody tried again.
 
-- [ ] Each barrier has a type and a link, or the words "not checked".
-- [ ] Each smallest proof has a pass limit.
-- [ ] Each barrier has a fallback.
-- [ ] No barrier of the type "nature" stays open. If one does, change the goal in Phase 3.
+**Find:** Run a current text-recognition model on 50 real receipts today. The old experience does not count.
+
+**Adapt:** The app knows the card payment. It does not need to read the total. It only needs to match the receipt to a payment, and this problem is easier.
+
+**Create:** If the match also fails, remove the paper from the moment. The card payment starts the record, and the phone asks one question: "Work or private?" The law still needs a receipt, so the app gets an electronic one from the taxi company. Build that screen, and try it after a real taxi payment.
+
+The goal stayed the same in all three steps. Only the path changed.
+
+## Before you say that something cannot be done
+
+- [ ] You know the exact reason, and not only a general doubt.
+- [ ] You looked outside the category.
+- [ ] You built or ran something, and did not only read about it.
+- [ ] You tried a path that does not share the assumption of the first one.
+
+If all paths fail, tell the user what you tried and what each attempt showed. Then give the nearest thing that works today, and the part that is still missing.

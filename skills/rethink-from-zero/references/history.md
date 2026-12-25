@@ -1,12 +1,13 @@
 # History
 
-Read this file only if the user asks for a story, or if a story helps to explain a phase. Give the source with each story.
+Read this file only if the user asks for a story, or if a story helps to explain a principle. Give the source with each story.
 
 One success does not prove a method. A different team can use the same habits and fail. Use these stories as examples, not as evidence for a decision.
 
 ## Contents
 
 - The tablet came first
+- The magic paper
 - Two phones at the same time
 - The keyboard competition
 - The two-week limit
@@ -16,7 +17,7 @@ One success does not prove a method. A different team can use the same habits an
 
 ## The tablet came first
 
-**Habit:** keep the core idea, and question the product around it (Phase 2).
+**Habit:** follow the technology to a better product ("How to build").
 
 Steve Jobs said in 2010 that the work started as a tablet with a multi-touch display. He saw a prototype with its scroll movement, and thought that Apple could build a phone from it. Apple then put the tablet aside.
 
@@ -24,9 +25,23 @@ Apple did not start from nothing. FingerWorks sold multi-touch keyboards and pad
 
 Sources: [MacRumors, 2010](https://www.macrumors.com/2010/06/02/steve-jobs-confirms-ipad-like-tablet-concept-preceded-iphone/), [Wikipedia, FingerWorks](https://en.wikipedia.org/wiki/FingerWorks)
 
+## The magic paper
+
+**Habit:** create a crude version that works (Principle 2).
+
+Brian Huppi, Greg Christie, and Bas Ording worked in an old test lab at Apple. They connected a FingerWorks pad to a Mac. A projector showed the Mac interface on a sheet of paper on top of the pad.
+
+The projector did not focus correctly. Christie brought closeup lenses from the 1960s from his garage, and the team attached them with duct tape. Pieces of wood held the projector above the table.
+
+The system worked well. Ording and Imran Chaudhri made demos of lists that scroll and of pinch to zoom on it. Christie called it "magic paper".
+
+Tony Fadell also remembers a demo with a projector, approximately as large as a ping-pong table. The sources do not say if it was the same system.
+
+Sources: [Cult of Mac, 2017](https://www.cultofmac.com/490246/earliest-iphone-test-rig-was-built-from-wood-duct-tape-and-old-polaroid-lenses/), [MacRumors, 2017](https://www.macrumors.com/2017/06/25/apple-executives-original-iphone/)
+
 ## Two phones at the same time
 
-**Habit:** compare real designs, and adopt a part from the design that lost (Phase 5 and Phase 6).
+**Habit:** let the best idea win, and learn from the one that lost (Principle 4).
 
 The team of Tony Fadell worked on a prototype with the name P1. The team of Scott Forstall worked on P2, and P2 became the iPhone. One early concept was an iPod with a phone in it. Its click wheel had no good method for text entry, although the team worked for weeks on the problem.
 
@@ -36,7 +51,7 @@ Sources: [iMore, 2018](https://imore.com/how-tony-fadell-lost-prototype-iphone-m
 
 ## The keyboard competition
 
-**Habit:** let demos select the winner, and continue to change its details (Phase 6).
+**Habit:** let things that work select the winner, and continue to change the details (Principle 4).
 
 In approximately September 2005, Forstall tried to type his name on a prototype and could not. A few days later, Henri Lamiraux stopped the other work of the 15 engineers. All of them made keyboard prototypes.
 
@@ -48,17 +63,17 @@ Sources: [Commoncog, a summary of the book by Kocienda](https://commoncog.com/ca
 
 ## The two-week limit
 
-**Habit:** use a short effort limit to force a decision (Phase 1).
+**Habit:** use a short limit to get a bigger idea ("How to build").
 
-In 2005, Jobs was not satisfied with the software design. He gave the team of Greg Christie two weeks to improve it, or lose the project. The team succeeded. Christie also showed progress to Jobs two times each month, in a small room without windows.
+In 2005, Jobs was not satisfied with the software design. He gave the team of Greg Christie two weeks to improve it, or lose the project. The team succeeded. After this limit, it made many iPhone features, for example swipe to unlock. Christie also showed progress to Jobs two times each month, in a small room without windows.
 
 Copy the short limit and the regular demos. Do not copy the threat.
 
-Sources: [MacRumors, 2014](https://www.macrumors.com/2014/03/25/greg-christie-iphone-development/), [9to5Mac, 2014](https://9to5mac.com/2014/03/25/apple-engineer-greg-christie-discusses-the-process-of-creating-the-original-iphone/)
+Sources: [MacRumors, 2014](https://www.macrumors.com/2014/03/25/greg-christie-iphone-development/), [9to5Mac, 2014](https://9to5mac.com/2014/03/25/apple-engineer-greg-christie-discusses-the-process-of-creating-the-original-iphone/), [iMore, 2014](https://www.imore.com/apple-engineer-greg-christie-recounts-first-iphone-development-process-and-ultimatum-steve-jobs-gave)
 
 ## The glass
 
-**Habit:** find the type of a barrier before you accept it (Phase 4).
+**Habit:** find what is behind the "no" (Principle 2).
 
 The iPhone that Apple showed in January 2007 had a plastic screen, and plastic is easy to scratch. Corning had a strong glass, and it sold an earlier type with the name Chemcor. It did not have the capacity to make the new glass at the necessary volume. Corning changed its factory in Harrodsburg, Kentucky, and the iPhone shipped with glass in June 2007.
 
@@ -68,7 +83,7 @@ Sources: [Apple, 2007](https://www.apple.com/newsroom/2007/06/18iPhone-Delivers-
 
 ## The closed building
 
-**Habit:** keep outside opinions away from the designers (Phase 5).
+**Habit:** keep outside opinions away from the work (Principle 5).
 
 Forstall told a court in 2012 that the team worked in a secure building with a "Fight Club" sign at the entrance. He compared the building with a dorm. He could not tell new team members which project they joined, and he could select them only from Apple. He told them that the work would use their nights and weekends for years.
 
